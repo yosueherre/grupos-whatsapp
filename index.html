@@ -3,13 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Grupos WhatsApp</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
             margin: 0;
+            font-family: Arial, sans-serif;
             background: #f2f2f2;
+            color: #222;
         }
 
         header {
@@ -21,14 +27,32 @@
 
         header h1 {
             margin: 0;
+            font-size: 28px;
+        }
+
+        .boton-publicar {
+            display: block;
+            width: 90%;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 15px;
+            background: #128C7E;
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
         }
 
         .buscador {
-            padding: 20px;
+            padding: 10px 20px;
             text-align: center;
         }
 
-        input {
+        .buscador input {
             width: 90%;
             max-width: 500px;
             padding: 14px;
@@ -37,8 +61,53 @@
             font-size: 16px;
         }
 
+        .formulario {
+            display: none;
+            background: white;
+            width: 90%;
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+        }
+
+        .formulario h2 {
+            margin-top: 0;
+        }
+
+        .formulario input,
+        .formulario textarea,
+        .formulario select {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .formulario textarea {
+            height: 90px;
+            resize: none;
+        }
+
+        .boton-enviar {
+            width: 100%;
+            padding: 14px;
+            background: #25D366;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
         .grupos {
             padding: 10px 20px;
+            max-width: 600px;
+            margin: auto;
         }
 
         .grupo {
@@ -53,7 +122,12 @@
             margin-top: 0;
         }
 
-        .boton {
+        .categoria {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .boton-unirse {
             display: inline-block;
             background: #25D366;
             color: white;
@@ -72,32 +146,107 @@
     <p>Encuentra grupos y únete fácilmente</p>
 </header>
 
-<div class="buscador">
-    <input type="text" placeholder="🔎 Buscar grupos...">
+<button class="boton-publicar" onclick="mostrarFormulario()">
+    ➕ AÑADIR MI GRUPO
+</button>
+
+<div class="formulario" id="formulario">
+
+    <h2>➕ Añadir grupo</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre del grupo">
+
+    <textarea id="descripcion"
+        placeholder="Descripción del grupo"></textarea>
+
+    <select id="categoria">
+        <option value="">Selecciona una categoría</option>
+        <option>Amistad</option>
+        <option>Juegos</option>
+        <option>Música</option>
+        <option>Fútbol</option>
+        <option>Anime</option>
+        <option>Memes</option>
+        <option>Otros</option>
+    </select>
+
+    <input type="url" id="enlace"
+        placeholder="Enlace de WhatsApp">
+
+    <button class="boton-enviar" onclick="agregarGrupo()">
+        PUBLICAR GRUPO
+    </button>
+
 </div>
 
-<div class="grupos">
+<Div. clase="buscador">
+    <entrada tipo="texto"
+        Placeholder="🔎 Grupos Buscar"......>
+</Div.>
 
-    <div class="grupo">
-        <h2>🎮 Grupo de Free Fire</h2>
-        <p>Grupo para jugar Free Fire y conocer nuevos jugadores.</p>
-        <p>👥 Comunidad de jugadores</p>
+<Div. clase="Grupos">
 
-        <a class="boton" href="https://chat.whatsapp.com/" target="_blank">
-            UNIRME AL GRUPO
-        </a>
-    </div>
+    <Div. clase="Grupo">
+        <H2>🎮 Grupo de Free Fire</H2>
 
-    <div class="grupo">
-        <h2>🎵 Música</h2>
-        <p>Comparte música, artistas y canciones.</p>
+        <P. clase="Categoría">🎮 Juegos</P.>
 
-        <a class="boton" href="https://chat.whatsapp.com/" target="_blank">
-            UNIRME AL GRUPO
-        </a>
-    </div>
+        <P.>
+                Grupo para jugar Free Fire    
+                y conocer nuevos jugadores.    
+        </P.>
 
-</div>
+        <a.. clase="Boton-Unirse"
+           href="https://chat.whatsapp.com/"
+           objetivo.="_blank">
+             UNIRME 
+        </a..>
+    </Div.>
 
-</body>
-</html>
+</Div.>
+
+<guión>
+
+   función   función() { mostrarFormulario() { 
+
+ Const formulario = 
+ document.getElementById ("formulario"); 
+
+ if (formulario.style.display ==== "bloque") { 
+ formulario.style.display = "ninguno"; 
+ } más { 
+  formulario.style.display = "bloque";  
+ } 
+}
+
+}
+
+ Const nombre = 
+>
+
+ Const Descripción = 
+>
+
+ </ Categoría = Consta de Categoría = 
+ document.getElementById ("categoria").value; 
+
+>
+P.
+
+</
+             alerta ("Completa todos los campos.");      
+ retorno; retorno;
+ } }
+
+          alerta("¡Grupo enviado correctamente!"); alert("¡Grupo enviado correctamente!");     
+
+      document.getElementById ("nombre").value = ""; document.getElementById("nombre").value = "";    
+      document.getElementById ("descripción").value = ""; document.getElementById("descripcion").value = "";    
+ document.getElementById ("categoria").value = ""; document.getElementById ("categoria").value = "";
+ document.getElementById ("enlace").value = ""; document.getElementById ("enlace").value = "";
+}
+
+>/guión>
+
+>/cuerpo>
+           /cuerpo>     <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <      <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <       <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <      <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <       
