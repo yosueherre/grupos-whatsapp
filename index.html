@@ -1,142 +1,141 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Grupos WhatsApp</title>
+<title>Grupos WhatsApp</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f2f2f2;
-            color: #222;
-        }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
 
-        header {
-            background: #25D366;
-            color: white;
-            text-align: center;
-            padding: 25px 15px;
-        }
+header {
+    background: #25D366;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
 
-        header h1 {
-            margin: 0;
-            font-size: 28px;
-        }
+header h1 {
+    margin: 0;
+}
 
-        .boton-publicar {
-            display: block;
-            width: 90%;
-            max-width: 500px;
-            margin: 20px auto;
-            padding: 15px;
-            background: #128C7E;
-            color: white;
-            text-align: center;
-            border-radius: 10px;
-            text-decoration: none;
-            font-size: 18px;
-            font-weight: bold;
-            border: none;
-            cursor: pointer;
-        }
+.boton-publicar {
+    display: block;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #128C7E;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
 
-        .buscador {
-            padding: 10px 20px;
-            text-align: center;
-        }
+.formulario {
+    display: none;
+    background: white;
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
 
-        .buscador input {
-            width: 90%;
-            max-width: 500px;
-            padding: 14px;
-            border: 1px solid #ccc;
-            border-radius: 10px;
-            font-size: 16px;
-        }
+.formulario:target {
+    display: block;
+}
 
-        .formulario {
-            display: none;
-            background: white;
-            width: 90%;
-            max-width: 500px;
-            margin: 20px auto;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.15);
-        }
+.formulario h2 {
+    margin-top: 0;
+}
 
-        .formulario h2 {
-            margin-top: 0;
-        }
+.formulario input,
+.formulario textarea,
+.formulario select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
 
-        .formulario input,
-        .formulario textarea,
-        .formulario select {
-            width: 100%;
-            padding: 13px;
-            margin-bottom: 12px;
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            font-size: 15px;
-        }
+.formulario textarea {
+    height: 90px;
+}
 
-        .formulario textarea {
-            height: 90px;
-            resize: none;
-        }
+.boton-enviar {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #25D366;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
 
-        .boton-enviar {
-            width: 100%;
-            padding: 14px;
-            background: #25D366;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-        }
+.buscador {
+    padding: 10px 20px;
+    text-align: center;
+}
 
-        .grupos {
-            padding: 10px 20px;
-            max-width: 600px;
-            margin: auto;
-        }
+.buscador input {
+    width: 90%;
+    max-width: 500px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
 
-        .grupo {
-            background: white;
-            padding: 20px;
-            margin-bottom: 15px;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
+.grupos {
+    padding: 10px 20px;
+    Max-Width: 600px;
+    margin: auto;
+}
 
-        .grupo h2 {
-            margin-top: 0;
-        }
+.grupo {
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
 
-        .categoria {
-            color: #666;
-            font-size: 14px;
-        }
+.grupo h2 {
+    margin-top: 0;
+}
 
-        .boton-unirse {
-            display: inline-block;
-            background: #25D366;
-            color: white;
-            padding: 12px 20px;
-            border-radius: 8px;
-            text-decoration: none;
-            margin-top: 10px;
-        }
-    </style>
+.categoria {
+    color: #666;
+}
+
+.boton-unirse {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+</style>
 </head>
 
 <body>
@@ -144,109 +143,67 @@
 <header>
     <h1>📱 Grupos WhatsApp</h1>
     <p>Encuentra grupos y únete fácilmente</p>
-</header>
+</cabeza>
 
-<button class="boton-publicar" onclick="mostrarFormulario()">
-    ➕ AÑADIR MI GRUPO
-</button>
+<a.. href="#formulario" clase="Boton-Publicar">
+     ➕ AÑADIR MI GRUPO 
+</a..>
 
-<div class="formulario" id="formulario">
+<Div. clase="formulario" ID="formulario">
 
-    <h2>➕ Añadir grupo</h2>
+    <H2>➕ Añadir grupo</H2>
 
-    <input type="text" id="nombre" placeholder="Nombre del grupo">
+    <entrada tipo="texto" Titular de la posición de la posición="Nombre del grupo">
 
-    <textarea id="descripcion"
-        placeholder="Descripción del grupo"></textarea>
+    <textarea Titular de la posición de la posición="Descripción del grupo"></textarea>
 
-    <select id="categoria">
-        <option value="">Selecciona una categoría</option>
-        <option>Amistad</option>
-        <option>Juegos</option>
-        <option>Música</option>
-        <option>Fútbol</option>
-        <option>Anime</option>
-        <option>Memes</option>
-        <option>Otros</option>
-    </select>
+    <seleccionar>
+        <opción>Selecciona una categoría</opción>
+        <opción>Amistad</opción>
+        <opción>Juegos</opción>
+        <opción>Música</opción>
+        <opción>Fútbol</opción>
+        <opción>Anime</opción>
+        <opción>Memes</opción>
+        <opción>Otros</opción>
+    </seleccionar>
 
-    <input type="url" id="enlace"
-        placeholder="Enlace de WhatsApp">
+    <entrada tipo="URL" Titular de la posición de la posición="Enlace de WhatsApp">
 
-    <button class="boton-enviar" onclick="agregarGrupo()">
-        PUBLICAR GRUPO
-    </button>
+    <a.. href="#" clase="Boton-Enviar">
+ GRUPO PUBLICA 
+    </a..>
 
-</div>
+>
 
-<Div. clase="buscador">
-    <entrada tipo="texto"
-        Placeholder="🔎 Grupos Buscar"......>
-</Div.>
+<clase
+    entrada tipo="texto" Titular de la posición de la posición="🔎 Grupos Buscar"......>
+>
 
 <Div. clase="Grupos">
 
     <Div. clase="Grupo">
-        <H2>🎮 Grupo de Free Fire</H2>
 
-        <P. clase="Categoría">🎮 Juegos</P.>
+        <H2>📱 Grupo de WhatsApp</H2>
 
-        <P.>
-                Grupo para jugar Free Fire    
-                y conocer nuevos jugadores.    
+        <P. clase="Categoría">
+               👥 Amistad   
         </P.>
 
-        <a.. clase="Boton-Unirse"
+        <P.>
+               Comunidad para conocer personas,   
+               conversar y compartir.   
+        </P.>
+
+        <A.. clase="Boton-Unirse"
            href="https://chat.whatsapp.com/"
            objetivo.="_blank">
-             UNIRME 
-        </a..>
-    </Div.>
+               UNIRME   
+        </A..>
 
-</Div.>
+ Div.</> 
 
-<guión>
+</Div.>div>div>div>
 
-   función   función() { mostrarFormulario() { 
-
- Const formulario = 
- document.getElementById ("formulario"); 
-
- if (formulario.style.display ==== "bloque") { 
- formulario.style.display = "ninguno"; 
- } más { 
-  formulario.style.display = "bloque";  
- } 
-}
-
-}
-
- Const nombre = 
->
-
- Const Descripción = 
->
-
- </ Categoría = Consta de Categoría = 
- document.getElementById ("categoria").value; 
-
->
-P.
-
-</
-             alerta ("Completa todos los campos.");      
- retorno; retorno;
- } }
-
-          alerta("¡Grupo enviado correctamente!"); alert("¡Grupo enviado correctamente!");     
-
-      document.getElementById ("nombre").value = ""; document.getElementById("nombre").value = "";    
-      document.getElementById ("descripción").value = ""; document.getElementById("descripcion").value = "";    
- document.getElementById ("categoria").value = ""; document.getElementById ("categoria").value = "";
- document.getElementById ("enlace").value = ""; document.getElementById ("enlace").value = "";
-}
-
->/guión>
-
->/cuerpo>
-           /cuerpo>     <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <      <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <       <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <      <  <   <  <    <  <   <  <     <  <   <  <    <  <   <  <       
+</cuerpo>cuerpo>
+ </html> 
